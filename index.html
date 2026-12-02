@@ -316,33 +316,73 @@ review and use html and css validater any finiishing every section
                 <h2>Contact Us</h2>
                 <div class="contact-grid">
                     <!--
-                    Use the tamplate from my own midterim 
+                    reusing the code formate from my own midterm 
+                    changed the labels and classes to match this mockup
                     -->
                     <div class="contact-form">
                         <h3>Send us a message</h3>
                         <form>
                             <div>
-                                <label for=""></label>
-                                <input type="text">
+                                <label for="fullname">Full Name</label>
+                                <input type="text" id="fullname" name="fullname">
                             </div>
                             <div>
-                                <label for=""></label>
-                                <input type="text" name="" id="">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email">
                             </div>
                             <div>
-                                <label for=""></label>
-                                <textarea name="" id=""></textarea>
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message"></textarea>
                             </div>
-                            <input type="submit">
+                            <input type="submit" value="Send" class="send">
                         </form>
                     </div>
+                    <!--
+                    reusing the code formate from my own week 4 demo
 
+                    using:
+                    table
+                    thead
+                    th
+
+                    caption is not needed
+                    already us h3 as header
+
+                    I realized on the mockup the "Days" and "Hours" looks the same as
+                    "Monday - Friday"
+                    (thand is the same looking as td)
+                    I will cahnge that when I mod with CSS
+                    -->
                     <div class="hours-operate">
                         <h3>Hours of operation</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Days</th>
+                                    <th>Hours</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monday - Friday</td>
+                                    <td>9 AM - 6 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Saturday - Sunday</td>
+                                    <td>Closed</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
-
+                    <!--
+                    reusing the iframe code with Google Maps from week 12 demo
+                    -->
                     <div class="location">
                         <h3>Location</h3>
+                        <iframe class="maps"
+                            src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3019.4007634580357!2d-75.76052097367317!3d45.34901109111687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1salgonquin%20college!5e1!3m2!1sen!2sca!4v1795626172338!5m2!1sen!2sca"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
 
                 </div>
