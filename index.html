@@ -43,11 +43,31 @@ review and use html and css validater any finiishing every section
     I think flexbox and media queries in CSS can be able to organize the two ver
     -->
     <header id="home" class="site-header">
-        <div>
-            <img src="" alt="">
-            <nav>
+        <!--
+        use wrapper for the logo nav menu and search form 
+        to group all the header elements togetherin header
+        so after adding the CSS I can ajust the formate fot both mobile and desktop
+        and to control the layout like the width...
+        max-width and margin may be usful to center the elements
+        and make header full width in background
+        -->
+        <div class="wrapper">
+            <img src="" alt=""class="logo">
+            <!--
+            use the nav tag to create the nav menu and groupnthe nav links
+            the 5 navigation do not have the steps or order to follow
+            therefore use the unordered list (ul)
+            each nav item is independent by using list item (il)
+            il can also make my structure organized
+            assign unique ID to each nav and to consistent styling for the single page web
+            -->
+            <nav class="main-nav">
                 <ul>
-                    <li></li>
+                    <li><a href="Home"></a></li>
+                    <li><a href="About Us"></a></li>
+                    <li><a href="Services"></a></li>
+                    <li><a href="Team"></a></li>
+                    <li><a href="Contact"></a></li>
                 </ul>
             </nav>
         </div>
