@@ -150,3 +150,41 @@ i will try the first-child from week 5 to target thenav item to modify by mnot c
     background-color: #c78c06;
     color: #222;
 }
+
+/*
+From the mobile mockup 
+search input and the button are displayed next to each other
+I will try the Flexbox from Week 10 to make them horizontal to each other
+*/
+
+.search-form {
+    display: flex;
+}
+/* 
+use flex grow to fill the space
+use min width to allow the input to shrink on smaller screens
+then use padding edit the space and get the font
+*/
+.search-form input {
+    flex-grow: 1;
+    min-width: 0;
+    padding: 5px;
+    font-family: inherit;
+}
+
+/*
+I noticed that the mockup uses a search icon
+After the research i found out i can use Google material icon
+for the search icon 
+https://developers.google.com/fonts/docs/material_icons
+
+i will use the required colors for the background and modify 
+the search icon and border try match the mockup
+*/
+
+.search-form button {
+    background-color: #222;
+    color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 5px;
+}
