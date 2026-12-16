@@ -311,3 +311,142 @@ use block display avoid the white under */
     /* Margin-bottom seprate two parts of the p */
     margin-bottom: 15px;
 }
+
+/*
+Planing for:
+Our Services
+Our Vision
+Our Team
+
+these 3 are all very simple and much easier than header
+most of the thing i gusess all ar ethe css stuff already use just midify 
+to look like the muckpu
+*/
+
+
+/*
+Our Services:
+
+the 5 Services have exectly same HTML Structure & Class Names
+so ons css styling can cover all
+I will resue the About Us's wrapper img size title p 
+background settings 
+for buttom the same as Connect with us (Google material icons the same)
+but color is different need to edit
+
+*/
+
+.services > .wrapper {
+
+}
+
+.services h2 {
+
+}
+
+.service {
+
+}
+
+.service img {
+
+}
+
+.service-content {
+
+}
+
+.service-content h3 {
+
+}
+
+.service-content p {
+
+}
+
+.service-content a {
+
+}
+
+.service-content a .material-icons {
+
+}
+
+
+/*
+Our Vision:
+
+Our Vision has very close design as Welcome Banner 
+reuse the CSS background typography...
+
+the Image Tag edit to CSS Background again
+no clear box for this one
+
+*/
+
+.vision {
+
+}
+
+.vision > .wrapper {
+
+}
+
+.vision h2 {
+
+}
+
+.vision p {
+
+}
+
+.vision a {
+
+}
+
+.vision a .material-icons {
+
+}
+
+
+/*
+Our Team:
+the two Team members and Our Services is the same
+same structure and lass naming reuse same css styling
+
+use the same About Us structure
+H3 need modify and H4 have line to divivde
+
+*/
+
+.team > .wrapper {
+
+}
+
+.team h2 {
+
+}
+
+.team-member {
+
+}
+
+.team-member img {
+
+}
+
+.team-content {
+
+}
+
+.team-content h3 {
+
+}
+
+.team-content h4 {
+
+}
+
+.team-content p {
+
+}
