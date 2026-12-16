@@ -683,26 +683,119 @@ Test and Review both (guess open on phone and laptop can text eveything
 
 @media screen and (min-width: 760px) {
 
-    /* Header */
+    /* Header:
+    Use Flexbox make Logo Nav Search Form horizontal and center
+    remove Mobile Logo Area Padding of background mod Nav Search Form size
+    */
+    
+    .site-header > .wrapper {
 
+    }
 
-    /* Welcome Banner */
+    .logo-area {
 
+    }
 
-    /* About Us */
+    .main-nav {
 
+    }
 
-    /* Our Services */
+    .main-nav ul {
 
+    }
 
+    .main-nav li {
+
+    }
+
+     .main-nav a {
+
+     }
+
+     .search-form {
+        
+     }
+
+    /* Welcome Banner*/
+
+    .welcome-banner {
+
+    }
+
+    .banner-content h1 {
+        
+    }
+
+    /* About Us*/
+
+    .about-us > .wrapper {
+
+    }
+
+    .about-us img {
+
+    }
+
+    .about-content {
+
+    }
+    
+    /* Our Services*/
+
+    .services-grid {
+
+    }
+
+    .service {
+
+    }
+
+    .service:nth-child(1),
+    .service:nth-child(2){
+
+    }
+
+    .service-content a {
+
+    }
+   
     /* Our Vision */
 
-
     /* Our Team */
+    
+    .team-member {
 
+    }
+
+    .team-member img {
+        
+    }
+
+    .team-content {
+        
+    }
+
+    .team-member:last-child {
+
+    }
 
     /* Contact Us */
 
+    .contact-grid {
+
+    }
+
+    .contact-form {
+
+    }
+
+    .location {
+
+    }
+
+    .hours-operate {
+
+    }
 
     /* Footer */
 
