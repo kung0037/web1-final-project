@@ -134,5 +134,19 @@ try padding	to contor the sapce between
 */
 
 .main-nav a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #c78c06;
+    padding: 20px;
+}
 
+/* 
+from Mockup the Home have gold background instead of gray with the other nav
+i will try the first-child from week 5 to target thenav item to modify by mnot changing the html
+ */
+
+.main-nav li:first-child a {
+    background-color: #c78c06;
+    color: #222;
 }
