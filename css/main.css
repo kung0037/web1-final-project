@@ -561,15 +561,17 @@ Box-sizing can control the width and add height to Message textarea
 
 .contact-form textarea {
     height: 150px;
+    resize: none;
+    /* Remove textarea resize handle look move like the mockup */
 }
 
 .contact-form .send {
     background-color: #222;
     color: #c78c06;
-    font-size: 21px;
+    font-size: 18px;
     font-family: inherit;
     border: none;
-    padding: 5px;
+    padding: 2px 5px;
 }
 
 /* 
