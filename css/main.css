@@ -104,21 +104,35 @@ add a new div for logo and Padding for logoarea and (Block Display)to midify the
 */
 
 .site-header {
-
+    background-color: #222;
 }
 
 .wrapper {
-
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .site-header > .wrapper {
-
+    padding: 15px;
+    box-sizing: border-box;
 }
 
 .logo-area {
-
+    background-color: #c78c06;
+    padding-top: 15px;
 }
 
 .logo {
+    display: block;
+}
+/* 
+use display block let every Navigation Link has individul line
+use textalign to center the text
+text decoration to remove the buttom line of the Anchor 
+
+try padding	to contor the sapce between
+*/
+
+.main-nav a {
 
 }
