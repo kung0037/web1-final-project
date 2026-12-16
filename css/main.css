@@ -86,6 +86,18 @@ body {
     font-family: "Open Sans", sans-serif;
 }
 
+/* move to the top after bosy cause it does for all img setting */
+/* 
+When testing Mobile Preview 
+i rillize the image is wider then the mobile dsiplay
+i try to limit the size of all image and 
+keep them the original ratio the same time
+*/
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 /* 
 Header Background
 from the Mobile Mockup
@@ -190,12 +202,69 @@ the search icon and border try match the mockup
 }
 
 /* 
-When testing Mobile Preview 
-i rillize the image is wider then the mobile dsiplay
-i try to limit the size of all image and 
-keep them the original ratio the same time
-*/
-img {
-    max-width: 100%;
-    height: auto;
+basid on the Mobile Mockup i will use the css background from Week 6 
+to cover Welcome Banner and center it then use Padding keep the sapce up and down
+
+use the RGBA from Week 5
+create clear gray box so I can still see the img
+
+plan on using the following to modify all the text and spacing:
+Font-size
+Font-weight
+Line-height
+Margin
+Padding 
+
+
+Inline-block from Week 7 make Anchor Tag  of Connect with us like a bottom
+use the color require and manage to put the tri in the botton
+
+after putting all the code below I try to change the font size and spacing 
+make the display like very close to the muckup
+
+i use the Chrome DevTools Responsive View for testing mobile layout
+nerrow the page close to 700px that looks very simiar to the muckup
+
+will test on phone with github page after and if need will edit later
+ */
+.welcome-banner {
+    background-image: url("../images/main-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 70px 0;
+}
+
+.banner-content {
+    background-color: rgba(34, 34, 34, 0.7);
+    color: white;
+    padding: 45px 15px 15px;
+}
+
+.banner-content h1 {
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.banner-content p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.banner-content a {
+    display: inline-block;
+    background-color: #c78c06;
+    color: #222;
+    text-decoration: none;
+    font-size: 21px;
+    padding: 30px;
+}
+
+.banner-content a .material-icons {
+    font-size: 32px;
+    vertical-align: middle;
+    margin-left: 10px;
 }
