@@ -599,6 +599,11 @@ Padding control sapcing
     font-weight: 400;
 }
 
+/*shift the middle line of table more left close to the mockup*/
+.hours-operate th:first-child {
+    width: 56%;
+}
+
 .hours-operate td {
     text-align: left;
 }
@@ -614,4 +619,38 @@ take the Inline CSS from HTML move it here (the set border to 0)
     width: 100%;
     height: 450px;
     border: 0;
+}
+
+/*
+Footer very simalr mod as header for bakcground 
+just dark gray extend to the whole page
+reuse Wrapper comrol the size and padding
+keep Unsplash's underline
+Margin to break the words
+make the last text "All img..." closer to the buttom like the mockup
+*/
+
+.site-footer {
+    background-color: #222;
+    color: #c78c06;
+}
+
+.site-footer > .wrapper {
+    padding: 30px 15px 15px;
+    box-sizing: border-box;
+}
+
+.site-footer p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.site-footer p:last-child {
+    margin-bottom: 0;
+}
+
+.site-footer a {
+    color: #c78c06;
+    text-decoration: underline;
 }
