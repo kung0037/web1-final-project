@@ -499,3 +499,117 @@ H3 need modify and H4 have line to divivde
     font-size: 14px;
     line-height: 1.5;
 }
+
+/*  
+Contact Us include the Contact Form, Hours of Operation, Location 
+looking at the Mobile mockup its verdival strutruted
+reuse Wrapper Typography settings again
+
+*/
+
+.contact > .wrapper {
+    padding: 30px 15px 15px;
+    box-sizing: border-box;
+}
+
+.contact h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.contact h3 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.contact-grid > div {
+    margin-bottom: 20px;
+}
+
+/*
+the same to use the Midterm's Contact Form styling
+Block Display to sepate label and input 
+Set the width of the input fields to 100percent and 
+Box-sizing can control the width and add height to Message textarea
+
+*/
+
+.contact-form form div {
+    margin-bottom: 10px;
+}
+
+.contact-form label {
+    display: block;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.contact-form form div input,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    font-family: inherit;
+    border: 1px solid #888;
+}
+
+.contact-form textarea {
+    height: 150px;
+}
+
+.contact-form .send {
+    background-color: #222;
+    color: #c78c06;
+    font-size: 21px;
+    font-family: inherit;
+    border: none;
+    padding: 5px;
+}
+
+/* 
+Make Table fill Wrapper' width
+Borderfor the table's lines
+Padding control sapcing
+
+*/
+
+.hours-operate table {
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.hours-operate th,
+.hours-operate td {
+    border: 1px solid #222;
+    padding: 15px;
+}
+
+.hours-operate th {
+    background-color: #ffe6ac;
+    text-align: center;
+    font-weight: 400;
+}
+
+.hours-operate td {
+    text-align: left;
+}
+
+/*
+modify the the Google Maps iframe
+width to 100% modity the height like the mockup
+take the Inline CSS from HTML move it here (the set border to 0)
+*/
+
+.location .maps {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
