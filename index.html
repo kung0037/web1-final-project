@@ -1,3 +1,5 @@
+<!DOCTYPE html>
+<!--Based on the feedback, put the doctype on the first line of your HTML file-->
 <!--
 ************************************************************************************************
     
@@ -25,7 +27,6 @@ review and use html and css validater any finiishing every section
 ************************************************************************************************
 -->
 
-<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -90,16 +91,18 @@ review and use html and css validater any finiishing every section
             #2 option: hide it with HTML ( <label for="search" hidden> )
             #3 option: remove label just use input and button
 
+            Finally used options 3
+
             For now I think option 1 with CSS may be the best option
             -->
             <form action="#" method="get" class="search-form">
-                <label for="search">Search</label>
+                <!--Basied on the disgusion in class, remove the lable "<label for="search">Search</label>"-->
                 <input type="text" id="search" name="search" placeholder="Search">
                 <button type="submit">Search</button>
             </form>
         </div>
-    </header>
-    <!--
+
+        <!--
     the welcome banner where it says "welcome to three star media" 
     and the yellow onnect with us button
 
@@ -116,7 +119,9 @@ review and use html and css validater any finiishing every section
     will be a butter option since it just send the user to the contact page
     I will put the Anchor Tag for now and modify to a button with CSS later
     -->
-    <main>
+
+        <!--Based on the feedback, moved the hero section into header-->
+
         <section class="welcome-banner">
             <img src="images/main-banner.jpg" alt="Office">
             <div class="wrapper">
@@ -129,6 +134,8 @@ review and use html and css validater any finiishing every section
                 </div>
             </div>
         </section>
+    </header>
+    <main>
         <!--
         the about us section contains 1 img 1 heading 2 p
         h2 for the heading for now since h1 have been used in welcome section
