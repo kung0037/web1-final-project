@@ -530,6 +530,10 @@ reuse Wrapper Typography settings again
     margin-bottom: 20px;
 }
 
+.contact-grid > .location {
+    margin-bottom: 0;
+}
+
 /*
 the same to use the Midterm's Contact Form styling
 Block Display to sepate label and input 
@@ -689,114 +693,195 @@ Test and Review both (guess open on phone and laptop can text eveything
     */
     
     .site-header > .wrapper {
-
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 35px 15px;
+        gap: 20px;
     }
 
     .logo-area {
-
+        background-color: transparent;
+        padding-top: 0;
+        flex-shrink: 0;
     }
 
     .main-nav {
-
+        flex-grow: 1;
+        margin-left: 25px;
+        margin-right: 25px;
     }
 
     .main-nav ul {
-
+        display: flex;
     }
 
     .main-nav li {
-
+        flex-grow: 1;
     }
 
-     .main-nav a {
-
+    .main-nav a {
+        padding: 20px 5px;
      }
 
-     .search-form {
-        
+    .main-nav li:first-child a {
+        margin-left: 20px;
+        margin-right: 15px;
+    }
+
+    .search-form {
+        width: 23%;
      }
 
     /* Welcome Banner*/
 
     .welcome-banner {
-
+        padding: 45px 0;
     }
 
     .banner-content h1 {
-        
+        font-size: 80px;
     }
 
     /* About Us*/
 
     .about-us > .wrapper {
-
+        display: flex;
+        gap: 15px;
     }
 
     .about-us img {
-
+        width: 49%;
+        align-self: flex-start;
     }
 
     .about-content {
-
+        flex-grow: 1;
+        width: 49%;
+        padding-top: 0;
     }
     
     /* Our Services*/
 
     .services-grid {
-
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 15px;
     }
 
     .service {
-
+        grid-column: span 2;
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
     }
 
     .service:nth-child(1),
     .service:nth-child(2){
+        grid-column: span 3;
+    }
 
+    .service-content {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
     }
 
     .service-content a {
+        display: block;
+        text-align: center;
+        padding: 25px 10px;
+        margin-top: auto;
+    }
 
+    .services > .wrapper {
+        padding: 45px 15px 35px;
     }
    
     /* Our Vision */
 
+    .vision h2 {
+        font-size: 36px;
+    }
+
     /* Our Team */
     
     .team-member {
-
+        display: flex;
+        margin-bottom: 0;
     }
 
     .team-member img {
-        
+        width: 50%;
     }
 
     .team-content {
-        
+        width: 50%;
+        box-sizing: border-box;
     }
 
     .team-member:last-child {
+        flex-direction: row-reverse;
+    }
 
+    .team-content p {
+        font-size: 16px;
     }
 
     /* Contact Us */
 
     .contact-grid {
-
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
     }
 
     .contact-form {
-
+        grid-column: 1;
+        grid-row: 1;
     }
 
     .location {
-
+        grid-column: 2;
+        grid-row: 1;
     }
 
     .hours-operate {
+        grid-column: span 2;
+        grid-row: 2;
+    }
 
+    .contact-grid > .location {
+        margin-bottom: 20px;
+    }
+
+    .contact-grid > .hours-operate {
+        margin-bottom: 0;
     }
 
     /* Footer */
-
 }
+
+/****************************************************************************************************
+Final Review and Adjustments:
+
+After reviewing both layouts
+I made some final adjustments to the 
+spacing proportions font sizes widths for all emements
+
+I tested the display at both 759px and 760px several times 
+to make sure the layout switched smoothly between the mobile and desktop
+
+I mainly used:
+700px for mobile testing 
+1400px for desktop testing
+to see if match the mockup
+
+Both are visually very close to the original mockup
+However there are still a few minor differences in spacing
+around the header (Welcome Banner, and About Us) 
+section in the desktop ver
+I spent a lot of time adjusting the details
+Although I couldnt matched them exxecly the same 
+I believe the final result is very close to the original design
+****************************************************************************************************/
