@@ -85,3 +85,40 @@ I will set the font family in the body first so the entire website to use the sa
 body {
     font-family: "Open Sans", sans-serif;
 }
+
+/* 
+Header Background
+from the Mobile Mockup
+the header uses the dark gray color for background and 
+extends to the entire width of the web page
+
+use the same wrapper design from the Midterm
+as the required set the max width to 1200px 
+use margin to center everything
+
+use the Child Selector from Week 5 Header add Padding to the first wrapper
+so it wont effect the Welcome Banner
+
+Mobile Mockup the Logo on the top left of the gold background
+add a new div for logo and Padding for logoarea and (Block Display)to midify the loking
+*/
+
+.site-header {
+
+}
+
+.wrapper {
+
+}
+
+.site-header > .wrapper {
+
+}
+
+.logo-area {
+
+}
+
+.logo {
+
+}
