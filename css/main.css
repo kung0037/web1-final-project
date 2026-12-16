@@ -268,3 +268,46 @@ will test on phone with github page after and if need will edit later
     vertical-align: middle;
     margin-left: 10px;
 }
+/*
+About us:
+
+The layout is simpler compared to the Welcome 
+the  HTML i haved already follows the 
+mobile layout just reuse previous css functions
+i will keep consistent styling throughout the website
+*/
+
+/* use the yelow for background expend to the hole web width */
+.about-us {
+    background-color: #ffe6ac;
+}
+/* reuse the Wrapper with padding keep the space around 
+and Box-sizing to control width */
+.about-us > .wrapper {
+    padding: 15px;
+    box-sizing: border-box;
+}
+/* fill img with Wrapper width
+use block display avoid the white under */
+.about-us img {
+    width: 100%;
+    display: block;
+}
+
+.about-content {
+    padding-top: 20px;
+}
+
+.about-content h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 14px;
+    line-height: 1.5;
+    /* Margin-bottom seprate two parts of the p */
+    margin-bottom: 15px;
+}
