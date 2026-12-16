@@ -188,3 +188,14 @@ the search icon and border try match the mockup
     border: 1px solid #c78c06;
     padding: 5px;
 }
+
+/* 
+When testing Mobile Preview 
+i rillize the image is wider then the mobile dsiplay
+i try to limit the size of all image and 
+keep them the original ratio the same time
+*/
+img {
+    max-width: 100%;
+    height: auto;
+}
