@@ -337,39 +337,57 @@ but color is different need to edit
 */
 
 .services > .wrapper {
-
+    padding: 30px 15px 15px;
+    box-sizing: border-box;
 }
 
 .services h2 {
-
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 15px;
 }
 
 .service {
-
+    margin-bottom: 15px;
 }
 
 .service img {
-
+    width: 100%;
+    display: block;
 }
 
 .service-content {
-
+    background-color: #ffe6ac;
+    padding: 30px 15px 15px;
 }
 
 .service-content h3 {
-
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 15px;
 }
 
 .service-content p {
-
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
 }
 
 .service-content a {
-
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    font-size: 21px;
+    padding: 30px;
 }
 
 .service-content a .material-icons {
-
+    font-size: 32px;
+    vertical-align: middle;
+    margin-left: 10px;
 }
 
 
@@ -385,27 +403,45 @@ no clear box for this one
 */
 
 .vision {
-
+    background-image: url("../images/vision.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
 }
 
 .vision > .wrapper {
-
+    padding: 30px 15px 15px;
+    box-sizing: border-box;
 }
 
 .vision h2 {
-
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 15px;
 }
 
 .vision p {
-
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
 }
 
 .vision a {
-
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    border: 1px solid #c78c06;
+    text-decoration: none;
+    font-size: 21px;
+    padding: 30px;
 }
 
 .vision a .material-icons {
-
+    font-size: 32px;
+    vertical-align: middle;
+    margin-left: 10px;
 }
 
 
@@ -420,33 +456,46 @@ H3 need modify and H4 have line to divivde
 */
 
 .team > .wrapper {
-
+    padding: 30px 15px 15px;
+    box-sizing: border-box;
 }
 
 .team h2 {
-
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 15px;
 }
 
 .team-member {
-
+    margin-bottom: 15px;
 }
 
 .team-member img {
-
+    width: 100%;
+    display: block;
 }
 
 .team-content {
-
+    background-color: #ffe6ac;
+    padding: 15px;
 }
 
 .team-content h3 {
-
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.5;
 }
 
 .team-content h4 {
-
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    border-bottom: 2px solid #c78c06;
+    margin-bottom: 15px;
 }
 
 .team-content p {
-
+    font-size: 14px;
+    line-height: 1.5;
 }
