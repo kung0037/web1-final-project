@@ -654,3 +654,56 @@ make the last text "All img..." closer to the buttom like the mockup
     color: #c78c06;
     text-decoration: underline;
 }
+
+/****************************************************************************************************
+Planning for Desktop:
+
+develp orders:
+
+Media Query: setting Desktop Breakpoint
+
+Header:	Logo Nav search horizontal listing(Flexbox)
+
+Welcome Banner: edit font and size and spacing
+
+About Us: left img right text(Flexbox)
+
+Our Services: up two section down 3 section(Grid)
+
+Our Vision:	edit background and spacing
+
+Our Team: the x sahpe for the two guys(Flexbox)
+
+Contact Us:	the message and map on top table to buttom(Grid)
+
+Footer: just to fit Desktop sapcing
+
+Test and Review both (guess open on phone and laptop can text eveything
+****************************************************************************************************/
+
+@media screen and (min-width: 760px) {
+
+    /* Header */
+
+
+    /* Welcome Banner */
+
+
+    /* About Us */
+
+
+    /* Our Services */
+
+
+    /* Our Vision */
+
+
+    /* Our Team */
+
+
+    /* Contact Us */
+
+
+    /* Footer */
+
+}
